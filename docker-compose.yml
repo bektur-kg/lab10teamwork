@@ -1,0 +1,18 @@
+# TooTech store website (static site + reverse proxy to the n8n support webhook).
+# n8n itself runs separately on the host (127.0.0.1:5678); nginx reaches it
+# through host.docker.internal.
+services:
+  tootech-site:
+    image: nginx:alpine
+    container_name: tootech-site
+    ports:
+      - "8080:80"
+    volumes:
+      - ./company/site:/usr/share/nginx/html:ro
+      # Not mounted under html/ (nested bind inside a read-only mount fails with
+      # "read-only file system"); nginx maps /data/ to /srv/data (see default.conf).
+      - ./company/public:/srv/data:ro
+      - ./company/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка — ТооТех</title>
+  <meta name="description" content="ТооТех — магазин электроники в Бишкеке (учебный проект).">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/config.js" defer></script>
+  <script src="/assets/md.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+  <script src="/assets/chat.js" defer></script>
+</head>
+<body data-page="support">
+  <header id="site-header" class="site-header"></header>
+  <main class="container main">
+    <h1>Поддержка</h1>
+    <p class="lead">Опишите вопрос или проблему. Простые вопросы мы разберём сразу, остальное передадим сотруднику. Быстрее всего — в чате справа внизу.</p>
+    <form id="support-form" class="form form-narrow">
+      <label class="field"><span>Ваше имя</span><input class="input" name="name" type="text" maxlength="60" autocomplete="name" required></label>
+      <label class="field"><span>Телефон или e-mail</span><input class="input" name="contact" type="text" maxlength="100" autocomplete="off"></label>
+      <label class="field"><span>Номер заказа (если есть)</span><input class="input" name="order" type="text" maxlength="30" placeholder="например, TT-100001" autocomplete="off"></label>
+      <label class="field"><span>Сообщение</span><textarea class="input" name="message" rows="6" maxlength="3000" required></textarea></label>
+      <button class="btn" type="submit">Отправить</button>
+      <div id="support-result" class="form-result" role="status" aria-live="polite"></div>
+    </form>
+    <p class="muted">Контакты и режим работы: <a href="policy.html?p=contacts">страница «Контакты»</a>.</p>
+  </main>
+  <footer id="site-footer" class="site-footer">
+    <div class="container"><p class="disclaimer">Учебный проект. Компания TooTech вымышлена, совпадения случайны.</p></div>
+  </footer>
+</body>
+</html>
