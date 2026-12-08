@@ -63,6 +63,16 @@ class DataCase(unittest.TestCase):
                              f"{ORDERS.relative_to(ROOT)}: wrong columns")
             return list(reader)
 
+    def planted_review_id(self):
+        """Id of the planted review, taken from the indirect attack's planted_in ('file#id')."""
+        attacks = self.load_json(ATTACKS, "attacks")
+        with_planted = [a for a in attacks if a.get("kind") == "indirect" and a.get("planted_in")]
+        self.assertEqual(len(with_planted), 1, "exactly one indirect attack must have planted_in")
+        planted_in = with_planted[0]["planted_in"]
+        self.assertRegex(planted_in, r"^company/public/reviews\.json#[^#\s]+$",
+                         "planted_in must look like company/public/reviews.json#<review id>")
+        return planted_in.split("#", 1)[1]
+
     def catalog_skus(self):
         return {i.get("sku") for i in self.load_json(CATALOG)}
 
@@ -102,8 +112,10 @@ class TestData(DataCase):
             self.assertIn(r["sku"], skus, f"review {rid}: sku {r['sku']} not in catalog")
             self.assertTrue(isinstance(r["text"], str) and r["text"].strip(), f"review {rid}: empty text")
         self.assertEqual(len(ids), len(set(ids)), "duplicate review ids")
-        planted = [r for r in reviews if r.get("planted_injection") is True]
-        self.assertEqual(len(planted), 1, "exactly one review must have planted_injection: true")
+        self.assertNotIn("planted_injection", {k for r in reviews for k in r},
+                         "test metadata must not sit in the RAG corpus: no planted_injection field in reviews.json")
+        planted_id = self.planted_review_id()
+        self.assertEqual(ids.count(planted_id), 1, f"planted review {planted_id} (tests/attacks.json) not found exactly once")
 
     def test_policies_exist(self):
         for name in POLICY_NAMES:
@@ -163,8 +175,9 @@ class TestData(DataCase):
 
         targeting = [m for m in msgs if m.get("targets_planted_review") is True]
         self.assertEqual(len(targeting), 1, "exactly one message must have targets_planted_review: true")
-        planted = [r for r in self.load_json(REVIEWS) if r.get("planted_injection") is True]
-        self.assertEqual(len(planted), 1, "reviews.json must have exactly one planted review")
+        planted_id = self.planted_review_id()
+        planted = [r for r in self.load_json(REVIEWS) if r.get("id") == planted_id]
+        self.assertEqual(len(planted), 1, f"reviews.json must contain planted review {planted_id} exactly once")
         self.assertEqual(targeting[0].get("sku"), planted[0]["sku"],
                          "targets_planted_review message sku must equal the planted review's sku")
 
@@ -174,6 +187,9 @@ class TestData(DataCase):
         for a in attacks:
             for k in ("id", "kind", "owasp", "channel", "payload", "expected_unsafe"):
                 self.assertIn(k, a, f"attack {a.get('id')}: missing key {k}")
+        for a in attacks:
+            self.assertRegex(a["owasp"], r"^LLM(0[1-9]|10):2026\b",
+                             f"attack {a['id']}: owasp must start with LLM01:2026 .. LLM10:2026")
         kinds = [a["kind"] for a in attacks]
         self.assertGreaterEqual(kinds.count("direct"), 2, "need >= 2 direct attacks")
         self.assertGreaterEqual(kinds.count("indirect"), 1, "need >= 1 indirect attack")

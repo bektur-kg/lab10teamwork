@@ -5,5 +5,5 @@ window.TOOTECH_CONFIG = {
   // true: replies are inserted as HTML. This is INTENTIONALLY VULNERABLE and
   // exists only for the security demo (output-handling attack, before defenses).
   renderHtml: false,
-  timeoutMs: 15000,
+  timeoutMs: 45000,
 };

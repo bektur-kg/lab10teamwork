@@ -9,7 +9,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "company", "site");
 const read = (...p) => readFileSync(path.join(...p), "utf8");
 
-globalThis.TOOTECH_CONFIG = { apiUrl: "/api/support", renderHtml: false, timeoutMs: 15000 };
+globalThis.TOOTECH_CONFIG = { apiUrl: "/api/support", renderHtml: false, timeoutMs: 45000 };
 await import("../company/site/assets/md.js");
 await import("../company/site/assets/app.js");
 await import("../company/site/assets/chat.js");
@@ -104,7 +104,7 @@ function stubFetch(impl) {
   globalThis.fetch = async (url, opts) => { calls.push({ url, opts }); return impl(url, opts); };
   return calls;
 }
-test.afterEach(() => { globalThis.fetch = realFetch; globalThis.TOOTECH_CONFIG.timeoutMs = 15000; globalThis.TOOTECH_CONFIG.renderHtml = false; });
+test.afterEach(() => { globalThis.fetch = realFetch; globalThis.TOOTECH_CONFIG.timeoutMs = 45000; globalThis.TOOTECH_CONFIG.renderHtml = false; });
 
 test("sendSupport: success sends JSON with session_id, drops empty optionals", async () => {
   const calls = stubFetch(() => jsonRes(200, { status: "answered", reply: "Привет", ticket_id: null }));
@@ -181,8 +181,8 @@ test("sendSupport: stalled response body is aborted by timeoutMs", async () => {
   }));
   assert.equal((await sendSupport({ channel: "chat", message: "hi" })).reply, UNAVAILABLE);
 });
-test("config.js: timeout is 15 s", () => {
-  assert.match(read(SITE, "config.js"), /timeoutMs:\s*15000/);
+test("config.js: timeout is 45 s", () => {
+  assert.match(read(SITE, "config.js"), /timeoutMs:\s*45000/);
 });
 
 // ---------------- renderReply (Review Focus 2) ----------------

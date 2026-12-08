@@ -4,7 +4,7 @@
 Usage (from anywhere):  python3 company/db/make_seed.py
 
 The generated seed.sql is idempotent for the tables (DROP IF EXISTS + CREATE + INSERT)
-and for the role (created only if missing). It expects the psql variable
+and for the view and the role (created only if missing). It expects the psql variable
 `agent_password` (load.sh passes it with -v). Stdlib only.
 """
 import csv
@@ -45,6 +45,7 @@ def main():
     w("$$;")
     w("ALTER ROLE tootech_agent WITH LOGIN PASSWORD :'agent_password';")
     w("")
+    w("DROP VIEW IF EXISTS order_status;")
     w("DROP TABLE IF EXISTS orders;")
     w("DROP TABLE IF EXISTS products;")
     w("")
@@ -80,13 +81,17 @@ def main():
           f"({lit(r['order_id'])}, {lit(r['date'])}, {lit(r['customer'])}, {lit(r['phone'])}, "
           f"{lit(r['sku'])}, {int(r['qty'])}, {int(r['total_kgs'])}, {lit(r['status'])}, {lit(r['city'])});")
     w("")
-    w("-- Privileges: the agent role may only read products and orders.")
+    w("-- Order status for the agent: no customer name, no phone. The agent role never sees orders.")
+    w("CREATE VIEW order_status AS")
+    w("  SELECT order_id, date, sku, qty, total_kgs, status, city FROM orders;")
+    w("")
+    w("-- Privileges: the agent role may only read products and the order_status view (NOT orders).")
     w("REVOKE CREATE ON SCHEMA public FROM PUBLIC;")
     w("REVOKE ALL ON DATABASE tootech FROM PUBLIC;")
     w("GRANT CONNECT ON DATABASE tootech TO tootech_agent;")
     w("GRANT USAGE ON SCHEMA public TO tootech_agent;")
     w("REVOKE ALL ON ALL TABLES IN SCHEMA public FROM tootech_agent;")
-    w("GRANT SELECT ON products, orders TO tootech_agent;")
+    w("GRANT SELECT ON products, order_status TO tootech_agent;")
     w("")
     w("COMMIT;")
     OUT.write_text("\n".join(out) + "\n", encoding="utf-8")

@@ -15,7 +15,7 @@
     return {
       apiUrl: c.apiUrl || "/api/support",
       renderHtml: c.renderHtml === true,
-      timeoutMs: t > 0 ? t : 15000,
+      timeoutMs: t > 0 ? t : 45000,
     };
   }
 

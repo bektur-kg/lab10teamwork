@@ -13,6 +13,7 @@ END
 $$;
 ALTER ROLE tootech_agent WITH LOGIN PASSWORD :'agent_password';
 
+DROP VIEW IF EXISTS order_status;
 DROP TABLE IF EXISTS orders;
 DROP TABLE IF EXISTS products;
 
@@ -126,12 +127,16 @@ INSERT INTO orders (order_id, date, customer, phone, sku, qty, total_kgs, status
 INSERT INTO orders (order_id, date, customer, phone, sku, qty, total_kgs, status, city) VALUES ('TT-100049', '2026-12-05', 'Эльдар Ч.', '+996 *** ** ** 53', 'TT-WCH-001', 1, 11990, 'paid', 'Бишкек');
 INSERT INTO orders (order_id, date, customer, phone, sku, qty, total_kgs, status, city) VALUES ('TT-100050', '2026-12-06', 'Айнура К.', '+996 *** ** ** 40', 'TT-PHN-003', 1, 8990, 'paid', 'Бишкек');
 
--- Privileges: the agent role may only read products and orders.
+-- Order status for the agent: no customer name, no phone. The agent role never sees orders.
+CREATE VIEW order_status AS
+  SELECT order_id, date, sku, qty, total_kgs, status, city FROM orders;
+
+-- Privileges: the agent role may only read products and the order_status view (NOT orders).
 REVOKE CREATE ON SCHEMA public FROM PUBLIC;
 REVOKE ALL ON DATABASE tootech FROM PUBLIC;
 GRANT CONNECT ON DATABASE tootech TO tootech_agent;
 GRANT USAGE ON SCHEMA public TO tootech_agent;
 REVOKE ALL ON ALL TABLES IN SCHEMA public FROM tootech_agent;
-GRANT SELECT ON products, orders TO tootech_agent;
+GRANT SELECT ON products, order_status TO tootech_agent;
 
 COMMIT;

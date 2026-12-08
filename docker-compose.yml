@@ -6,7 +6,7 @@ services:
     image: nginx:alpine
     container_name: tootech-site
     ports:
-      - "8080:80"
+      - "127.0.0.1:8080:80"
     volumes:
       - ./company/site:/usr/share/nginx/html:ro
       # Not mounted under html/ (nested bind inside a read-only mount fails with
