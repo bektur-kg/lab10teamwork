@@ -1,0 +1,81 @@
+{
+  "id": "tootechStub0001",
+  "name": "TooTech Support Stub (Toktobekov)",
+  "nodes": [
+    {
+      "id": "b1f0a1c2-0001-4a00-9000-000000000001",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "b1f0a1c2-7007-4a00-9000-0000000000a1",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tootech-support",
+        "responseMode": "responseNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "b1f0a1c2-0002-4a00-9000-000000000002",
+      "name": "Build stub reply",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Stub for the TooTech support agent. Replaced by the real agent workflow later.\nconst body = ($json && $json.body) || {};\nconst raw = (typeof body.message === 'string') ? body.message.trim() : '';\nconst ticket_id = 'T-' + Date.now();\nif (!raw) {\n  return [{ json: { status: 'answered', reply: 'Пустое сообщение', ticket_id } }];\n}\nconst status = raw.toLowerCase().includes('жалоб') ? 'queued' : 'answered';\nconst shown = raw.length > 300 ? raw.slice(0, 300) : raw;\nreturn [{ json: { status, reply: 'Это тестовый ответ. Вы написали: ' + shown, ticket_id } }];\n"
+      }
+    },
+    {
+      "id": "b1f0a1c2-0003-4a00-9000-000000000003",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {
+          "responseCode": 200
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Build stub reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build stub reply": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

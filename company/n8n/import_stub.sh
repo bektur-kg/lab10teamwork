@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Import + activate the TooTech stub webhook workflow in the Lab 9 n8n container.
+# Usage: import_stub.sh [--deactivate]
+#   (no args)     import stub_webhook.json, publish it, restart n8n, wait for health
+#   --deactivate  unpublish the stub (free the path for the real agent), restart n8n
+set -euo pipefail
+
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CONTAINER="n8n"
+WORKFLOW_ID="tootechStub0001"
+PROJECT_ID="NMFe8VMrsI5ASAAf"
+HEALTH_URL="http://127.0.0.1:5678/healthz"
+TIMEOUT=90
+
+wait_healthy() {
+  local i code
+  for ((i = 0; i < TIMEOUT; i++)); do
+    code="$(curl -s -o /dev/null -w '%{http_code}' "$HEALTH_URL" || true)"
+    if [[ "$code" == "200" ]]; then
+      echo "n8n is healthy."
+      return 0
+    fi
+    sleep 1
+  done
+  echo "ERROR: n8n did not become healthy within ${TIMEOUT}s" >&2
+  return 1
+}
+
+case "${1:-}" in
+  --deactivate)
+    docker exec "$CONTAINER" n8n unpublish:workflow --id="$WORKFLOW_ID"
+    ;;
+  "")
+    docker cp "$HERE/stub_webhook.json" "$CONTAINER:/tmp/stub_webhook.json"
+    docker exec "$CONTAINER" n8n import:workflow --input=/tmp/stub_webhook.json --projectId="$PROJECT_ID"
+    docker exec "$CONTAINER" n8n publish:workflow --id="$WORKFLOW_ID"
+    ;;
+  *)
+    echo "Usage: $0 [--deactivate]" >&2
+    exit 2
+    ;;
+esac
+
+# A running n8n applies publish/unpublish asynchronously; give it time before restarting.
+sleep 5
+docker restart "$CONTAINER" >/dev/null
+sleep 2
+wait_healthy
