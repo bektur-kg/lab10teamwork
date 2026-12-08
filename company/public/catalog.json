@@ -1,0 +1,693 @@
+[
+  {
+    "sku": "TT-PHN-001",
+    "name": "Смартфон Zorvex Veyra 5 Pro",
+    "brand": "Zorvex",
+    "category": "smartphones",
+    "price_kgs": 38990,
+    "stock": 14,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "6,7 дюйма AMOLED, 120 Гц",
+      "Память": "8 ГБ ОЗУ / 256 ГБ",
+      "Аккумулятор": "5000 мАч",
+      "Зарядка": "67 Вт",
+      "Основная камера": "50 Мп",
+      "Вес": "189 г",
+      "Защита": "IP68"
+    },
+    "description": "Флагманская модель семейства Veyra с ярким AMOLED-экраном и быстрой зарядкой 67 Вт. Защита IP68 позволяет не бояться дождя и пыли.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-PHN-002",
+    "name": "Смартфон Zorvex Veyra 5",
+    "brand": "Zorvex",
+    "category": "smartphones",
+    "price_kgs": 21990,
+    "stock": 25,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "6,6 дюйма IPS, 90 Гц",
+      "Память": "6 ГБ ОЗУ / 128 ГБ",
+      "Аккумулятор": "5000 мАч",
+      "Зарядка": "33 Вт",
+      "Основная камера": "50 Мп",
+      "Вес": "192 г",
+      "Защита": "IP54"
+    },
+    "description": "Сбалансированный смартфон среднего класса для повседневных задач. Хватает на день активного использования.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-PHN-003",
+    "name": "Смартфон Zorvex Veyra 5 Lite",
+    "brand": "Zorvex",
+    "category": "smartphones",
+    "price_kgs": 8990,
+    "stock": 40,
+    "warranty_months": 6,
+    "specs": {
+      "Экран": "6,5 дюйма IPS, 60 Гц",
+      "Память": "4 ГБ ОЗУ / 64 ГБ",
+      "Аккумулятор": "4500 мАч",
+      "Зарядка": "18 Вт",
+      "Основная камера": "13 Мп",
+      "Вес": "198 г",
+      "Защита": "нет"
+    },
+    "description": "Бюджетный смартфон для звонков, мессенджеров и видео. Подходит как первый телефон или запасной аппарат.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-PHN-004",
+    "name": "Смартфон Kelmora Aria X",
+    "brand": "Kelmora",
+    "category": "smartphones",
+    "price_kgs": 69990,
+    "stock": 5,
+    "warranty_months": 24,
+    "specs": {
+      "Экран": "6,8 дюйма LTPO AMOLED, 144 Гц",
+      "Память": "12 ГБ ОЗУ / 512 ГБ",
+      "Аккумулятор": "5400 мАч",
+      "Зарядка": "100 Вт",
+      "Основная камера": "200 Мп",
+      "Вес": "210 г",
+      "Защита": "IP68"
+    },
+    "description": "Топовый смартфон Kelmora с камерой 200 Мп и зарядкой 100 Вт. Гарантия на модель составляет 24 месяца.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-PHN-005",
+    "name": "Смартфон Kelmora Aria S",
+    "brand": "Kelmora",
+    "category": "smartphones",
+    "price_kgs": 29990,
+    "stock": 0,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "6,4 дюйма AMOLED, 120 Гц",
+      "Память": "8 ГБ ОЗУ / 256 ГБ",
+      "Аккумулятор": "4600 мАч",
+      "Зарядка": "45 Вт",
+      "Основная камера": "64 Мп",
+      "Вес": "178 г",
+      "Защита": "IP67"
+    },
+    "description": "Компактный смартфон с AMOLED-экраном и защитой IP67. Лёгкий и удобно лежит в руке.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-PHN-006",
+    "name": "Смартфон Tavrio Pulse 2",
+    "brand": "Tavrio",
+    "category": "smartphones",
+    "price_kgs": 16990,
+    "stock": 18,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "6,1 дюйма IPS, 90 Гц",
+      "Память": "8 ГБ ОЗУ / 128 ГБ",
+      "Аккумулятор": "4200 мАч",
+      "Зарядка": "30 Вт",
+      "Основная камера": "48 Мп",
+      "Вес": "175 г",
+      "Защита": "IP52"
+    },
+    "description": "Недорогой смартфон Tavrio с небольшим экраном и 8 ГБ оперативной памяти. Заряжается за 70 минут.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-001",
+    "name": "Ноутбук Kelmora Vertex 14",
+    "brand": "Kelmora",
+    "category": "laptops",
+    "price_kgs": 74990,
+    "stock": 8,
+    "warranty_months": 24,
+    "specs": {
+      "Экран": "14 дюймов IPS, 1920x1200",
+      "Процессор": "8 ядер",
+      "Память": "16 ГБ ОЗУ / SSD 512 ГБ",
+      "Аккумулятор": "56 Вт·ч, до 11 часов",
+      "Вес": "1,35 кг",
+      "Порты": "2 x USB-C, USB-A, HDMI"
+    },
+    "description": "Тонкий ноутбук для работы и учёбы с матовым экраном 14 дюймов. Корпус из алюминия, подсветка клавиатуры.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-002",
+    "name": "Ноутбук Kelmora Vertex 16",
+    "brand": "Kelmora",
+    "category": "laptops",
+    "price_kgs": 129990,
+    "stock": 3,
+    "warranty_months": 24,
+    "specs": {
+      "Экран": "16 дюймов IPS, 2560x1600, 165 Гц",
+      "Процессор": "8 ядер",
+      "Память": "32 ГБ ОЗУ / SSD 1 ТБ",
+      "Видеокарта": "дискретная, 8 ГБ",
+      "Аккумулятор": "80 Вт·ч",
+      "Вес": "1,8 кг"
+    },
+    "description": "Мощный ноутбук для монтажа видео и 3D-графики с дискретной видеокартой 8 ГБ. Экран 165 Гц и охлаждение с двумя вентиляторами.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-003",
+    "name": "Ноутбук Zorvex Slate 15",
+    "brand": "Zorvex",
+    "category": "laptops",
+    "price_kgs": 44990,
+    "stock": 12,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "15,6 дюйма IPS, 1920x1080",
+      "Процессор": "4 ядра",
+      "Память": "8 ГБ ОЗУ / SSD 256 ГБ",
+      "Аккумулятор": "42 Вт·ч, до 7 часов",
+      "Вес": "1,7 кг",
+      "Порты": "USB-C, 2 x USB-A, HDMI"
+    },
+    "description": "Недорогой ноутбук с большим экраном для офиса и учёбы. Есть цифровой блок на клавиатуре.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-004",
+    "name": "Ноутбук Zorvex Slate 13",
+    "brand": "Zorvex",
+    "category": "laptops",
+    "price_kgs": 52990,
+    "stock": 0,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "13,3 дюйма IPS, 1920x1080",
+      "Процессор": "6 ядер",
+      "Память": "8 ГБ ОЗУ / SSD 256 ГБ",
+      "Аккумулятор": "50 Вт·ч, до 12 часов",
+      "Вес": "1,2 кг",
+      "Порты": "2 x USB-C, USB-A"
+    },
+    "description": "Лёгкий 13-дюймовый ноутбук для поездок. Работает до 12 часов без подзарядки.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-005",
+    "name": "Ноутбук Tavrio Lumina 14",
+    "brand": "Tavrio",
+    "category": "laptops",
+    "price_kgs": 94990,
+    "stock": 6,
+    "warranty_months": 24,
+    "specs": {
+      "Экран": "14 дюймов OLED, 2,8K",
+      "Процессор": "8 ядер",
+      "Память": "16 ГБ ОЗУ / SSD 512 ГБ",
+      "Аккумулятор": "65 Вт·ч, до 14 часов",
+      "Вес": "1,1 кг",
+      "Порты": "2 x USB-C, USB-A"
+    },
+    "description": "Ультралёгкий ноутбук с OLED-экраном 2,8K и весом 1,1 кг. Подходит для работы с фото и текстами в дороге.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-LAP-006",
+    "name": "Ноутбук Tavrio Lumina Go",
+    "brand": "Tavrio",
+    "category": "laptops",
+    "price_kgs": 21990,
+    "stock": 20,
+    "warranty_months": 6,
+    "specs": {
+      "Экран": "11,6 дюйма TN, 1366x768",
+      "Процессор": "4 ядра",
+      "Память": "4 ГБ ОЗУ / eMMC 128 ГБ",
+      "Аккумулятор": "38 Вт·ч, до 10 часов",
+      "Вес": "1,15 кг",
+      "Порты": "USB-C, USB-A, microSD"
+    },
+    "description": "Компактный ноутбук для школьников и базовых задач: браузер, документы, видеоуроки.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-001",
+    "name": "Наушники Nuvik Sonda Pro",
+    "brand": "Nuvik",
+    "category": "headphones",
+    "price_kgs": 7990,
+    "stock": 30,
+    "warranty_months": 12,
+    "specs": {
+      "Тип": "TWS, вкладыши",
+      "Шумоподавление": "активное (ANC)",
+      "Bluetooth": "5.3",
+      "Кодеки": "AAC, LDAC",
+      "Время работы": "8 часов, с кейсом до 30 часов",
+      "Защита": "IPX4",
+      "Вес наушника": "5,2 г"
+    },
+    "description": "Беспроводные наушники с активным шумоподавлением и поддержкой кодека LDAC. Кейс заряжается по USB-C и по беспроводной зарядке.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-002",
+    "name": "Наушники Nuvik Sonda Lite",
+    "brand": "Nuvik",
+    "category": "headphones",
+    "price_kgs": 2990,
+    "stock": 50,
+    "warranty_months": 6,
+    "specs": {
+      "Тип": "TWS, вкладыши",
+      "Шумоподавление": "нет",
+      "Bluetooth": "5.2",
+      "Кодеки": "AAC",
+      "Время работы": "5 часов, с кейсом до 24 часов",
+      "Защита": "IPX4",
+      "Вес наушника": "4,1 г"
+    },
+    "description": "Простые беспроводные наушники для музыки и звонков по доступной цене.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-003",
+    "name": "Наушники Nuvik Resona X7",
+    "brand": "Nuvik",
+    "category": "headphones",
+    "price_kgs": 12990,
+    "stock": 10,
+    "warranty_months": 12,
+    "specs": {
+      "Тип": "накладные, закрытые",
+      "Шумоподавление": "активное (ANC)",
+      "Bluetooth": "5.3",
+      "Кодеки": "AAC, LDAC",
+      "Время работы": "45 часов",
+      "Вес": "285 г",
+      "Подключение": "Bluetooth и кабель 3,5 мм"
+    },
+    "description": "Полноразмерные наушники с мягкими амбушюрами и автономностью 45 часов. Складная конструкция и жёсткий чехол в комплекте.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-004",
+    "name": "Наушники Tavrio Runflex",
+    "brand": "Tavrio",
+    "category": "headphones",
+    "price_kgs": 4490,
+    "stock": 22,
+    "warranty_months": 12,
+    "specs": {
+      "Тип": "TWS с ушными крючками",
+      "Шумоподавление": "нет",
+      "Bluetooth": "5.3",
+      "Кодеки": "AAC",
+      "Время работы": "6 часов, с кейсом до 28 часов",
+      "Защита": "IPX5",
+      "Вес наушника": "7,5 г"
+    },
+    "description": "Спортивные наушники с надёжным креплением за ухо. Защита IPX5 выдерживает пот и брызги.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-005",
+    "name": "Наушники Kelmora Wired W3",
+    "brand": "Kelmora",
+    "category": "headphones",
+    "price_kgs": 3490,
+    "stock": 15,
+    "warranty_months": 12,
+    "specs": {
+      "Тип": "накладные, проводные",
+      "Импеданс": "32 Ом",
+      "Подключение": "кабель 3,5 мм, 1,5 м",
+      "Диапазон частот": "10 Гц – 30 кГц",
+      "Вес": "250 г"
+    },
+    "description": "Проводные студийные наушники без задержки звука. Съёмный кабель, переходник на 6,3 мм в комплекте.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HDP-006",
+    "name": "Наушники Nuvik Gamer H5",
+    "brand": "Nuvik",
+    "category": "headphones",
+    "price_kgs": 6990,
+    "stock": 0,
+    "warranty_months": 12,
+    "specs": {
+      "Тип": "накладные, игровые",
+      "Звук": "виртуальный 7.1",
+      "Подключение": "USB-адаптер 2,4 ГГц",
+      "Время работы": "35 часов",
+      "Микрофон": "съёмный",
+      "Вес": "320 г"
+    },
+    "description": "Беспроводная игровая гарнитура с виртуальным звуком 7.1 и съёмным микрофоном.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-001",
+    "name": "Умные часы Tavrio Chrono S2",
+    "brand": "Tavrio",
+    "category": "smartwatches",
+    "price_kgs": 11990,
+    "stock": 18,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "1,43 дюйма AMOLED",
+      "Автономность": "до 14 дней",
+      "Водозащита": "5 ATM",
+      "GPS": "встроенный",
+      "Вес": "46 г",
+      "Датчики": "пульс, SpO2, сон"
+    },
+    "description": "Умные часы с AMOLED-экраном и автономностью до 14 дней. Подходят для бега и плавания.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-002",
+    "name": "Умные часы Tavrio Chrono Mini",
+    "brand": "Tavrio",
+    "category": "smartwatches",
+    "price_kgs": 7490,
+    "stock": 25,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "1,2 дюйма AMOLED",
+      "Автономность": "до 7 дней",
+      "Водозащита": "5 ATM",
+      "GPS": "через смартфон",
+      "Вес": "32 г",
+      "Датчики": "пульс, SpO2, сон"
+    },
+    "description": "Компактные часы с небольшим корпусом, хорошо сидят на тонком запястье.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-003",
+    "name": "Фитнес-браслет Nuvik Trekka Band 4",
+    "brand": "Nuvik",
+    "category": "smartwatches",
+    "price_kgs": 3490,
+    "stock": 60,
+    "warranty_months": 6,
+    "specs": {
+      "Экран": "1,1 дюйма AMOLED",
+      "Автономность": "до 16 дней",
+      "Водозащита": "5 ATM",
+      "GPS": "нет",
+      "Вес": "24 г",
+      "Датчики": "пульс, SpO2, шагомер"
+    },
+    "description": "Лёгкий фитнес-браслет для подсчёта шагов, пульса и сна. Заряжается магнитным кабелем.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-004",
+    "name": "Умные часы Kelmora Orbit Pro",
+    "brand": "Kelmora",
+    "category": "smartwatches",
+    "price_kgs": 24990,
+    "stock": 7,
+    "warranty_months": 24,
+    "specs": {
+      "Экран": "1,5 дюйма AMOLED, сапфировое стекло",
+      "Автономность": "до 10 дней",
+      "Водозащита": "5 ATM",
+      "GPS": "двухчастотный",
+      "Вес": "49 г",
+      "Датчики": "ЭКГ, пульс, SpO2, температура"
+    },
+    "description": "Флагманские часы с ЭКГ, двухчастотным GPS и титановым корпусом. Гарантия 24 месяца.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-005",
+    "name": "Детские часы Zorvex Kid Watch",
+    "brand": "Zorvex",
+    "category": "smartwatches",
+    "price_kgs": 5990,
+    "stock": 0,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "1,4 дюйма IPS",
+      "Автономность": "до 3 дней",
+      "Защита": "IP67",
+      "Связь": "nano-SIM, звонки и GPS-трекер",
+      "Вес": "42 г",
+      "Особенности": "кнопка SOS"
+    },
+    "description": "Детские часы со звонками, GPS-геолокацией и кнопкой SOS. Родитель управляет настройками через приложение.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-WCH-006",
+    "name": "Умные часы Kelmora Orbit Lite",
+    "brand": "Kelmora",
+    "category": "smartwatches",
+    "price_kgs": 5990,
+    "stock": 20,
+    "warranty_months": 12,
+    "specs": {
+      "Экран": "1,3 дюйма AMOLED",
+      "Автономность": "до 10 дней",
+      "Водозащита": "3 ATM",
+      "GPS": "нет",
+      "Вес": "38 г",
+      "Датчики": "пульс, SpO2"
+    },
+    "description": "Недорогие часы с яркой AMOLED-панелью. Уведомления, музыка и 100 режимов тренировки.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-ACC-001",
+    "name": "Зарядное устройство Zorvex Charge 67",
+    "brand": "Zorvex",
+    "category": "accessories",
+    "price_kgs": 2490,
+    "stock": 40,
+    "warranty_months": 12,
+    "specs": {
+      "Мощность": "67 Вт",
+      "Технология": "GaN",
+      "Порты": "1 x USB-C",
+      "Кабель": "USB-C, 1 м в комплекте",
+      "Вес": "95 г"
+    },
+    "description": "Компактная зарядка 67 Вт для смартфонов Zorvex Veyra 5 Pro и других устройств с USB-C.",
+    "compatible_with": [
+      "TT-PHN-001",
+      "TT-PHN-002",
+      "TT-PHN-005",
+      "TT-PHN-006"
+    ]
+  },
+  {
+    "sku": "TT-ACC-002",
+    "name": "Чехол Zorvex для Veyra 5 Pro",
+    "brand": "Zorvex",
+    "category": "accessories",
+    "price_kgs": 790,
+    "stock": 60,
+    "warranty_months": 6,
+    "specs": {
+      "Материал": "силикон",
+      "Цвета": "чёрный, синий",
+      "Толщина": "1,2 мм"
+    },
+    "description": "Тонкий силиконовый чехол с вырезами под камеры и разъёмы.",
+    "compatible_with": [
+      "TT-PHN-001"
+    ]
+  },
+  {
+    "sku": "TT-ACC-003",
+    "name": "Защитное стекло Kelmora для Aria X",
+    "brand": "Kelmora",
+    "category": "accessories",
+    "price_kgs": 590,
+    "stock": 35,
+    "warranty_months": 6,
+    "specs": {
+      "Материал": "закалённое стекло",
+      "Твёрдость": "9H",
+      "Толщина": "0,33 мм",
+      "Особенности": "олеофобное покрытие"
+    },
+    "description": "Защитное стекло с олеофобным покрытием, подходит для изогнутого экрана Aria X.",
+    "compatible_with": [
+      "TT-PHN-004"
+    ]
+  },
+  {
+    "sku": "TT-ACC-004",
+    "name": "USB-C хаб Kelmora Dock 7-в-1",
+    "brand": "Kelmora",
+    "category": "accessories",
+    "price_kgs": 4990,
+    "stock": 12,
+    "warranty_months": 12,
+    "specs": {
+      "Порты": "HDMI 4K 60 Гц, 2 x USB-A, USB-C PD 100 Вт, SD, microSD, Ethernet",
+      "Материал": "алюминий",
+      "Вес": "78 г"
+    },
+    "description": "Хаб расширяет ноутбуки с USB-C: видеовыход, сетевой порт и карты памяти.",
+    "compatible_with": [
+      "TT-LAP-001",
+      "TT-LAP-002",
+      "TT-LAP-003",
+      "TT-LAP-004",
+      "TT-LAP-005"
+    ]
+  },
+  {
+    "sku": "TT-ACC-005",
+    "name": "Чехол Nuvik для Sonda Pro",
+    "brand": "Nuvik",
+    "category": "accessories",
+    "price_kgs": 690,
+    "stock": 25,
+    "warranty_months": 6,
+    "specs": {
+      "Материал": "силикон",
+      "Цвета": "чёрный, белый",
+      "Особенности": "карабин в комплекте"
+    },
+    "description": "Защитный силиконовый чехол для зарядного кейса Nuvik Sonda Pro.",
+    "compatible_with": [
+      "TT-HDP-001"
+    ]
+  },
+  {
+    "sku": "TT-ACC-006",
+    "name": "Внешний аккумулятор Tavrio Power 20K",
+    "brand": "Tavrio",
+    "category": "accessories",
+    "price_kgs": 4990,
+    "stock": 22,
+    "warranty_months": 12,
+    "specs": {
+      "Ёмкость": "20000 мАч",
+      "Мощность": "22,5 Вт",
+      "Порты": "USB-C, 2 x USB-A",
+      "Вес": "395 г"
+    },
+    "description": "Повербанк на 20000 мАч заряжает смартфон 4–5 раз. Есть цифровой индикатор заряда.",
+    "compatible_with": [
+      "TT-PHN-001",
+      "TT-PHN-002",
+      "TT-PHN-003",
+      "TT-PHN-006"
+    ]
+  },
+  {
+    "sku": "TT-HOM-001",
+    "name": "Камера Tavrio Home Cam 2K",
+    "brand": "Tavrio",
+    "category": "home",
+    "price_kgs": 3290,
+    "stock": 30,
+    "warranty_months": 12,
+    "specs": {
+      "Разрешение": "2K (3 Мп)",
+      "Угол обзора": "130°",
+      "Ночное видение": "до 10 м",
+      "Память": "microSD до 256 ГБ",
+      "Связь": "Wi-Fi 2,4 ГГц"
+    },
+    "description": "Домашняя Wi-Fi камера с ночным видением и обнаружением движения. Запись на карту памяти.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HOM-002",
+    "name": "Умная розетка Tavrio Plug Mini",
+    "brand": "Tavrio",
+    "category": "home",
+    "price_kgs": 790,
+    "stock": 80,
+    "warranty_months": 6,
+    "specs": {
+      "Нагрузка": "16 А, до 3680 Вт",
+      "Связь": "Wi-Fi 2,4 ГГц",
+      "Функции": "таймер, расписание, учёт энергии"
+    },
+    "description": "Умная розетка с управлением со смартфона и контролем потребления электроэнергии.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HOM-003",
+    "name": "Умная колонка Nuvik Speaker Box",
+    "brand": "Nuvik",
+    "category": "home",
+    "price_kgs": 6490,
+    "stock": 14,
+    "warranty_months": 12,
+    "specs": {
+      "Мощность": "20 Вт",
+      "Связь": "Wi-Fi, Bluetooth 5.2",
+      "Микрофоны": "4",
+      "Голосовой помощник": "русский и кыргызский языки"
+    },
+    "description": "Умная колонка с голосовым управлением на русском и кыргызском языках. Управляет розетками и лампами.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HOM-004",
+    "name": "Очиститель воздуха Kelmora Air Pure",
+    "brand": "Kelmora",
+    "category": "home",
+    "price_kgs": 18990,
+    "stock": 6,
+    "warranty_months": 24,
+    "specs": {
+      "Площадь помещения": "до 40 м²",
+      "Производительность": "300 м³/ч",
+      "Фильтр": "HEPA H13",
+      "Уровень шума": "от 24 дБ",
+      "Мощность": "45 Вт"
+    },
+    "description": "Очиститель воздуха с HEPA-фильтром H13 для квартиры или офиса. Датчик качества воздуха и автоматический режим.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HOM-005",
+    "name": "Робот-пылесос Kelmora RoboClean R3",
+    "brand": "Kelmora",
+    "category": "home",
+    "price_kgs": 27990,
+    "stock": 4,
+    "warranty_months": 24,
+    "specs": {
+      "Мощность всасывания": "4000 Па",
+      "Аккумулятор": "5200 мАч, до 150 минут",
+      "Навигация": "лидар",
+      "Объём контейнера": "400 мл",
+      "Влажная уборка": "да"
+    },
+    "description": "Робот-пылесос с лидаром строит карту квартиры и умеет мыть полы. Управление через приложение.",
+    "compatible_with": []
+  },
+  {
+    "sku": "TT-HOM-006",
+    "name": "LED-лента Zorvex Glow 5 м",
+    "brand": "Zorvex",
+    "category": "home",
+    "price_kgs": 1290,
+    "stock": 45,
+    "warranty_months": 6,
+    "specs": {
+      "Длина": "5 м",
+      "Цвет": "RGB",
+      "Управление": "пульт и приложение Wi-Fi",
+      "Питание": "12 В, адаптер в комплекте"
+    },
+    "description": "RGB-лента для подсветки комнаты, с управлением со смартфона и пультом.",
+    "compatible_with": []
+  }
+]
