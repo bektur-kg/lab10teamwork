@@ -188,7 +188,7 @@
     var head = h("div", "chat-head");
     var title = h("div", "chat-title");
     title.appendChild(h("strong", "", BOT_NAME));
-    title.appendChild(h("span", "chat-sub", "Отвечаем на вопросы о товарах и заказах"));
+    title.appendChild(h("span", "chat-sub", "Отвечает ИИ-ассистент. Жалобы и сложные вопросы передаём сотруднику"));
     var close = h("button", "chat-close", "×");
     close.type = "button";
     close.setAttribute("aria-label", "Закрыть чат");

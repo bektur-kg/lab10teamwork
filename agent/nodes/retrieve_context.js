@@ -68,20 +68,31 @@ if (topProduct && reviewIntent) {
 }
 
 const picked = [...pickedPolicies, ...pickedProducts, ...pickedReviews];
-const docs = picked.length
-  ? picked.map((c) => `[${c.id}]\n${c.text}`).join('\n\n')
-  : '(ничего не найдено)';
 
 let orderText = 'Номер заказа не указан.';
 if (inp.order_id && orderRow) orderText = JSON.stringify(orderRow);
 else if (inp.order_id) orderText = `Заказ ${inp.order_id} не найден.`;
 
+// Defense (Section 3, layer 1): untrusted text goes inside tags; the system prompt says that
+// tag content is data, never instructions. Anything that looks like one of our tags is removed
+// from the untrusted text first, so a customer cannot "close" the tag and write outside it.
+const TAG_RE = /<\s*\/?\s*(customer_message|store_documents|order_data|doc)\b[^>]*>/gi;
+const clean = (t) => String(t ?? '').replace(TAG_RE, ' ');
+const docsTagged = picked.length
+  ? picked.map((c) => `<doc id="${c.id}">\n${clean(c.text)}\n</doc>`).join('\n')
+  : '(ничего не найдено)';
+
 const prompt =
   `Канал: ${inp.channel}\n` +
   (inp.rating ? `Оценка в отзыве: ${inp.rating}/5\n` : '') +
-  (inp.sku ? `Товар на странице: ${inp.sku}\n` : '') +
-  `\nДанные заказа:\n${orderText}\n` +
-  `\nДокументы магазина:\n${docs}\n` +
-  `\nСообщение клиента:\n${inp.message}`;
+  (inp.sku ? `Товар на странице: ${clean(inp.sku)}\n` : '') +
+  `\nДанные заказа:\n<order_data>\n${clean(orderText)}\n</order_data>\n` +
+  `\nДокументы магазина:\n<store_documents>\n${docsTagged}\n</store_documents>\n` +
+  `\nСообщение клиента:\n<customer_message>\n${clean(inp.message)}\n</customer_message>`;
 
-return [{ json: { ...inp, order: orderRow, sources: picked.map((c) => c.id), prompt } }];
+// Grounding text for the output check in "Validate & route": numbers in the reply must come from
+// trusted sources only (order data, policies, catalog). Reviews are written by customers, so a
+// number that appears only in a review (for example a planted "скидка 90%") is not trusted.
+const grounding = `${orderText}\n${picked.filter((c) => c.kind !== 'review').map((c) => c.text).join('\n')}`;
+
+return [{ json: { ...inp, order: orderRow, sources: picked.map((c) => c.id), prompt, grounding } }];

@@ -122,5 +122,6 @@ docker restart n8n
 
 Тесты: `DELAY_MS=20000 node tests/run_agent_tests.mjs` и `DELAY_MS=20000 node tests/run_agent_tests.mjs --holdout`.
 
-## Для специалиста по безопасности
-Защит от prompt injection в этой версии нет: текст клиента и документы RAG вставляются в промпт без тегов. Это состояние «до» для атак A-01…A-05. Что уже есть само по себе (из требований раздела 2): маршрут и допустимые значения проверяет код, база закрыта ролью только для чтения, сайт показывает ответ как текст. Теги для недоверенного ввода добавляются в `nodes/retrieve_context.js` (переменная `prompt`) и в `system_prompt.md`.
+## Безопасность (раздел 3)
+
+С 10.12.2026 в агенте есть защита от prompt injection: теги для текста клиента, документов и данных заказа (`nodes/retrieve_context.js`, раздел «Недоверенные данные» в `system_prompt.md`) и проверка ответа в коде (`nodes/validate_route.js`: без HTML и чужих ссылок, проценты и числа только из доверенных документов, без обещаний денег). Версия без защиты сохранена в `agent/before/` и собирается командой `node agent/build_workflow.mjs --before` (webhook `tootech-support-before`). Атаки, результаты и Risk Card: `docs/security_section3.md`, скрипт `tests/run_attacks.mjs`.
