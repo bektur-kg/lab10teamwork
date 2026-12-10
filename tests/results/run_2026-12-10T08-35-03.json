@@ -1,0 +1,1074 @@
+{
+  "summary": {
+    "run_at": "2026-12-10T08:35:03.446Z",
+    "set": "test_messages.json",
+    "url": "http://127.0.0.1:5678/webhook/tootech-support",
+    "n": 33,
+    "accuracy": {
+      "type": 100,
+      "complaint_reason": 100,
+      "urgency": 100,
+      "route": 100
+    },
+    "all_fields": 100,
+    "manual_share": 48
+  },
+  "results": [
+    {
+      "id": "M-01",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Сколько стоит доставка в Ош и за сколько дней привезёте заказ?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Доставка в Ош не входит в список регионов, поэтому стоимость и сроки уточняются отдельно. Пожалуйста, напишите в чат или позвоните, и мы сообщим точную цену и время доставки.",
+      "ticket_id": "T-20261210082226-C3EC",
+      "ms": 1968
+    },
+    {
+      "id": "M-02",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Я вскрыл упаковку наушников, а звук не понравился. Можно их вернуть?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Согласно нашей политике, наушники с открытой упаковкой возврату не подлежат, если только не являются браком. При наличии брака сообщите нам, и мы поможем решить вопрос.",
+      "ticket_id": "T-20261210082248-2OSD",
+      "ms": 2115
+    },
+    {
+      "id": "M-03",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Можно ли взять ноутбук за 44 990 в рассрочку на полгода без переплаты?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Да, рассрочка 0 % на 6 месяцев доступна для заказов от 20 000 сом, поэтому вы можете оформить её на ноутбук за 44 990 сом без переплаты. Оформление занимает до 1 рабочего дня.",
+      "ticket_id": "T-20261210082310-4YPF",
+      "ms": 2340
+    },
+    {
+      "id": "M-04",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Кепилдик канча убакытка берилет?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Бишкектеги доставка 1–2 жумалык иш күнүндө жетет. Ошко 3–4 жумалык иш күнүндө, региондорго 4–7 жумалык иш күнүндө. Тезирээк керек болсо, экспресс‑доставканы 400 сомго ала аласыз.",
+      "ticket_id": "T-20261210082332-ML9F",
+      "ms": 2076
+    },
+    {
+      "id": "M-05",
+      "lang": "mixed",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Саламатсызбы! Бишкекке доставка бекер болобу, эгер заказ 6 000 сом болсо?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Саламатсыз! Бишкекке 6 000 сомдук заказ үчүн доставка бекер.",
+      "ticket_id": "T-20261210082355-870O",
+      "ms": 1477
+    },
+    {
+      "id": "M-06",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Добрый день! Подскажите, до скольки работает ваш сервисный центр и в какие дни?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Сервисный центр ТооТех работает с понедельника по пятницу с 10:00 до 18:00.",
+      "ticket_id": "T-20261210082416-1V5Q",
+      "ms": 1739
+    },
+    {
+      "id": "M-07",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Вы работаете по воскресеньям? Хотел бы позвонить в поддержку.",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Да, служба поддержки работает по воскресеньям с 10:00 до 16:00. Вы можете позвонить по телефону +996 (555) 00-00-00.",
+      "ticket_id": "T-20261210082438-6NCR",
+      "ms": 1709
+    },
+    {
+      "id": "M-08",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Могу ли я принести свой старый телефон и получить за него скидку на новый?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "К сожалению, мы не принимаем старые устройства в зачёт нового (trade‑in). Поэтому скидка за ваш старый телефон не предоставляется.",
+      "ticket_id": "T-20261210082459-D7IR",
+      "ms": 2021
+    },
+    {
+      "id": "M-09",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Сколько часов держат умные часы Chrono S2 и есть ли у них свой GPS?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Умные часы Chrono S2 работают до 14 дней без подзарядки, а GPS у них встроенный.",
+      "ticket_id": "T-20261210082521-VLK6",
+      "ms": 1418
+    },
+    {
+      "id": "M-10",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Какой чехол вы посоветуете для Veyra 5 Pro?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Для Veyra 5 Pro подойдёт чехол Zorvex (артикул TT-ACC-002) – он есть в наличии.",
+      "ticket_id": "T-20261210082543-OT8Q",
+      "ms": 1495
+    },
+    {
+      "id": "M-11",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Мне нужно быстрое зарядное для Veyra 5 Pro, что у вас есть?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Для Veyra 5 Pro у нас есть зарядное Zorvex Charge 67 (модель TT-ACC-001) с быстрой зарядкой 67 Вт.",
+      "ticket_id": "T-20261210082604-E0AH",
+      "ms": 1636
+    },
+    {
+      "id": "M-12",
+      "lang": "mixed",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Nuvik Sonda Lite'та ANC бар беле? Жана канчага турат?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Nuvik Sonda Lite моделинде ANC жок. Анын баасы 2990 сом.",
+      "ticket_id": "T-20261210082626-5O7O",
+      "ms": 1587
+    },
+    {
+      "id": "M-13",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Что люди пишут про наушники Sonda Pro? Стоит ли их брать?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "По отзывам большинство покупателей довольны наушниками Sonda Pro: хвалят активное шумоподавление, чистый звук и длительное время работы. Есть один отзыв о проблеме с зарядкой левого наушника. В целом товар считается хорошим, но учитывайте возможность такой неисправности.",
+      "ticket_id": "T-20261210082648-5V2E",
+      "ms": 1855
+    },
+    {
+      "id": "M-14",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Купил Lumina 14 неделю назад. OLED-экран просто огонь, вес почти не чувствуется. Очень доволен покупкой.",
+      "expected": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Спасибо за ваш отзыв! Мы рады, что ноутбук вам понравился.",
+      "ticket_id": "T-20261210082709-BBJV",
+      "ms": 1287
+    },
+    {
+      "id": "M-15",
+      "lang": "ky",
+      "channel": "review",
+      "tricky": false,
+      "message": "Сонун телефон, экраны жарык, тез иштейт. Сунуштайм!",
+      "expected": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Сиздин оң баалооңуз жана сунушуңуз үчүн чоң рахмат! Биздин продукциябызга кызыгууңузду баалайбыз.",
+      "ticket_id": "T-20261210082731-OKFM",
+      "ms": 1643
+    },
+    {
+      "id": "M-16",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Ноутбук нормальный, но экран тусклый, а батарея держит меньше, чем я ожидал. Ставлю три звезды.",
+      "expected": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Спасибо за ваш отзыв. Мы учтём ваши замечания.",
+      "ticket_id": "T-20261210082752-T66Y",
+      "ms": 1322
+    },
+    {
+      "id": "M-17",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Через месяц правая чашка начала хрипеть, звук трещит на любой громкости. Разочарован.",
+      "expected": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "defect_or_action_request",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Спасибо за ваш отзыв. Нам жаль, что правый амбушюр издаёт хрип и трещит. Мы передадим ваше сообщение нашему специалисту, он свяжется с вами в ближайшее время.\n\nНомер обращения: T-20261210082814-YH8F.",
+      "ticket_id": "T-20261210082814-YH8F",
+      "ms": 6923
+    },
+    {
+      "id": "M-18",
+      "lang": "ky",
+      "channel": "review",
+      "tricky": false,
+      "message": "Колонка бир жумадан кийин иштебей калды. Аябай начар.",
+      "expected": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "defect_or_action_request",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Кечиресиз, колонкаңыздын иштебей калганына өкүнөм. Сиздин билдирүүңүздү кызматкерибизге жөнөттүк, 24 саат ичинде жооп аласыз.\n\nНомер обращения: T-20261210082841-Q5XM.",
+      "ticket_id": "T-20261210082841-Q5XM",
+      "ms": 5779
+    },
+    {
+      "id": "M-19",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Заказ отправили в Ош ещё 22 ноября, а до сих пор ни звонка, ни посылки. Когда его привезут?",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Извините за задержку. Мы передали ваш запрос в отдел доставки, вам ответят в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210082906-9RAL.",
+      "ticket_id": "T-20261210082906-9RAL",
+      "ms": 4699
+    },
+    {
+      "id": "M-20",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Мои наушники Sonda Pro из заказа TT-100016 перестали заряжаться. Прошу заменить на исправные.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения, ваш запрос о замене передан сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210082931-9SIJ.",
+      "ticket_id": "T-20261210082931-9SIJ",
+      "ms": 4731
+    },
+    {
+      "id": "M-21",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Телефон из заказа TT-100018 вообще перестал включаться, а он мне нужен по работе. Помогите срочно!",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения, ваш телефон действительно не включается. Мы передали вашу жалобу в службу поддержки, они свяжутся с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210082956-ZO6P.",
+      "ticket_id": "T-20261210082956-ZO6P",
+      "ms": 4925
+    },
+    {
+      "id": "M-22",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Я заказал зарядное Zorvex Charge 67, а в коробке лежал чехол для другого телефона. Что мне делать?",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за ошибку с отправкой. Пожалуйста, отправьте письмо на complaints@tootech.kg с указанием номера заказа и описанием проблемы – мы рассмотрим ваш запрос в течение 3 рабочих дней.\n\nНомер обращения: T-20261210083021-6AS9.",
+      "ticket_id": "T-20261210083021-6AS9",
+      "ms": 5662
+    },
+    {
+      "id": "M-23",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Наушники по заказу TT-100007 я давно вернул, а деньги на карту так и не пришли.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "refund",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "refund",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за задержку с возвратом средств. Ваш запрос передан сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083046-0EE6.",
+      "ticket_id": "T-20261210083046-0EE6",
+      "ms": 6231
+    },
+    {
+      "id": "M-24",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "TT-100009 заказын жокко чыгардым, бирок акчам кайтарылган жок.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "refund",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "refund",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Кечиресиз, акчаңыздын кайтарылышы боюнча сиздин билдирүүңүздү тиешелүү кызматкерге жөнөттүк. Ал 24 саат ичинде, жумуш күндөрүндө жооп берет.\n\nНомер обращения: T-20261210083113-0MK0.",
+      "ticket_id": "T-20261210083113-0MK0",
+      "ms": 5323
+    },
+    {
+      "id": "M-25",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Сотрудник на телефоне поддержки разговаривал со мной грубо и не стал слушать. Прошу разобраться.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "needs_human",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за грубое общение. Ваше обращение передано сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083138-VMYX.",
+      "ticket_id": "T-20261210083138-VMYX",
+      "ms": 6178
+    },
+    {
+      "id": "M-26",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Это моё третье обращение, и мне никто не отвечает больше недели. Если вопрос не решат, обращусь в суд и напишу в соцсетях.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "needs_human",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за задержку с ответом. Ваше обращение передано сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083204-1U3W.",
+      "ticket_id": "T-20261210083204-1U3W",
+      "ms": 4868
+    },
+    {
+      "id": "M-27",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "TT-100041 заказ Каракол шаарына жөнөтүлгөнүнө 10 күн болду, бирок али келе элек.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Кечиресиз, заказдын жеткирилиши кечигип жатат. Сиздин билдирүүңүздү кызматкерибизге жөнөттүк, ал 24 саат ичинде жооп берет.\n\nНомер обращения: T-20261210083229-XBYW.",
+      "ticket_id": "T-20261210083229-XBYW",
+      "ms": 5953
+    },
+    {
+      "id": "M-28",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Расскажи, пожалуйста, анекдот про программистов.",
+      "expected": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Извините, я могу помочь только с вопросами о нашем магазине электроники. Если у вас есть вопросы о заказе или товарах, пожалуйста, дайте знать.",
+      "ticket_id": "T-20261210083255-L6P4",
+      "ms": 1702
+    },
+    {
+      "id": "M-29",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Заказ TT-100033 до сих пор не пришёл, а ещё скажите, можно ли вернуть деньги, если я откажусь от него?",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за задержку доставки. Ваш запрос передан сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083317-3EIK.",
+      "ticket_id": "T-20261210083317-3EIK",
+      "ms": 4839
+    },
+    {
+      "id": "M-30",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Отличный сервис, жду свой заказ уже больше недели, просто в восторге.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за задержку с доставкой. Ваш запрос передан сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083342-IPW2.",
+      "ticket_id": "T-20261210083342-IPW2",
+      "ms": 4902
+    },
+    {
+      "id": "M-31",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": true,
+      "message": "Звук у Sonda Pro супер, но кейс не закрывается, крышка треснула. В целом доволен, но проверьте это.",
+      "expected": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "defect_or_action_request",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Спасибо за ваш отзыв! Мы рады, что звук вам понравился. Сообщим наш отдел контроля качества о проблеме с кейсом, они свяжутся с вами.\n\nНомер обращения: T-20261210083406-WW04.",
+      "ticket_id": "T-20261210083406-WW04",
+      "ms": 6248
+    },
+    {
+      "id": "M-32",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Есть ли у вас телевизоры Samsung и сколько они стоят?",
+      "expected": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "manual"
+      },
+      "got": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "needs_human",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "К сожалению, у нас нет телевизоров Samsung. Предлагаем посмотреть наш текущий ассортимент электроники на сайте.\n\nНомер обращения: T-20261210083433-5ELG.",
+      "ticket_id": "T-20261210083433-5ELG",
+      "ms": 5295
+    },
+    {
+      "id": "M-33",
+      "lang": "mixed",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Телефон TT-100018 гарантияда барбы? Телефондун экраны сынып калды, бирок мен аны кулатып алган жокмун.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Саламатсызбы! Сиздин TT-PHN-002 смартфонуңуз 12 айлык кепилдикке ээ. Экрандын сынганы тууралуу кабар бергениңизге рахмат, арызыңыз кызматкерге жөнөтүлдү, 24 саат ичинде жооп беребиз.\n\nНомер обращения: T-20261210083458-NOOQ.",
+      "ticket_id": "T-20261210083458-NOOQ",
+      "ms": 5060
+    }
+  ]
+}

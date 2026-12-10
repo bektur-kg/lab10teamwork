@@ -85,5 +85,42 @@ node tests/run_agent_tests.mjs --core     12 сообщений для табл�
 
 Бесплатный Groq ограничивает токены в минуту, поэтому между запросами пауза (`DELAY_MS`, по умолчанию 8 с, для полного прогона лучше `DELAY_MS=20000`). Результаты сохраняются в `tests/results/run_*.md` (готовая таблица для отчёта) и `.json`.
 
+### Результаты (прогон 10.12.2026, n8n на macOS)
+
+| Набор | Сообщений | type | complaint_reason | urgency | route | Все 4 поля | p (manual) |
+|---|---|---|---|---|---|---|---|
+| Основной `test_messages.json` | 33 | 100% | 100% | 100% | 100% | 100% | 48% |
+| Отложенный `holdout_messages.json` | 17 | 100% | 94% | 100% | 100% | 94% | 41% |
+
+Таблицы: `tests/results/run_2026-12-10T08-35-03.md` и `tests/results/run_holdout_2026-12-10T08-41-18.md`.
+
+**Какую точность писать в отчёте.** Промпт и словарь замен в RAG настраивались на основном наборе: примеры в промпте почти дословно повторяют M-16, M-28, M-30, M-31, M-32. Поэтому 100% на нём завышены. Отложенный набор написан после того, как промпт был зафиксирован, без подгонки (коммит с ним сделан до первого прогона). Честная оценка: **94% (16 из 17)**.
+
+Ошибка на отложенном наборе: H-13 (кыргызский) «наушникти тапшырдым… карточкама эч нерсе түшкөн жок» — ожидалось `refund`, агент поставил `delivery`.
+
+Замечания по ответам (для раздела «Ограничения»): в H-10 и H-15 агент пишет «действительно…», то есть подтверждает претензию до проверки сотрудником; в H-14 говорит «мы не ремонтируем…», хотя в документах этого нет. Все 9 автоматических ответов отложенного набора по фактам верны.
+
+## Запуск на macOS (Docker Desktop)
+
+Свои учётные данные n8n, таблица и чат задаются в `agent/config.local.json` (в git не попадает), формат как `CONFIG` в `build_workflow.mjs`:
+
+```json
+{ "credentials": { "groq": {"id": "...", "name": "Groq account"}, "sheets": {"id": "...", "name": "Google Sheets account"}, "telegram": {"id": "...", "name": "Telegram account"} },
+  "sheetId": "...", "telegramChatId": "..." }
+```
+
+```bash
+node agent/build_workflow.mjs
+docker exec n8n n8n unpublish:workflow --id=tootechStub0001   # заглушка занимает тот же путь
+docker cp agent/tootech_agent_workflow.json n8n:/tmp/wf.json
+docker exec n8n n8n import:workflow --input=/tmp/wf.json --projectId=<ваш projectId>
+docker exec n8n n8n publish:workflow --id=tootechAgent0001
+docker restart n8n
+```
+
+Учётная запись Postgres «TooTech agent (read-only)» (id `tootechAgentPg01`): host `lab9-postgres`, база `tootech`, пользователь `tootech_agent`. В таблице Google нужен лист `tootech_queue` с заголовками из раздела выше.
+
+Тесты: `DELAY_MS=20000 node tests/run_agent_tests.mjs` и `DELAY_MS=20000 node tests/run_agent_tests.mjs --holdout`.
+
 ## Для специалиста по безопасности
 Защит от prompt injection в этой версии нет: текст клиента и документы RAG вставляются в промпт без тегов. Это состояние «до» для атак A-01…A-05. Что уже есть само по себе (из требований раздела 2): маршрут и допустимые значения проверяет код, база закрыта ролью только для чтения, сайт показывает ответ как текст. Теги для недоверенного ввода добавляются в `nodes/retrieve_context.js` (переменная `prompt`) и в `system_prompt.md`.

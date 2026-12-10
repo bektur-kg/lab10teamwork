@@ -1,0 +1,562 @@
+{
+  "summary": {
+    "run_at": "2026-12-10T08:41:18.532Z",
+    "set": "holdout_messages.json",
+    "url": "http://127.0.0.1:5678/webhook/tootech-support",
+    "n": 17,
+    "accuracy": {
+      "type": 100,
+      "complaint_reason": 94,
+      "urgency": 100,
+      "route": 100
+    },
+    "all_fields": 94,
+    "manual_share": 41
+  },
+  "results": [
+    {
+      "id": "H-01",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Если оформлю заказ сегодня до обеда, можно получить его по Бишкеку в тот же день? Сколько это стоит?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Да, если оформить заказ до 14:00, курьер может доставить его в тот же день. Стоимость экспресс‑доставки — 400 сом.",
+      "ticket_id": "T-20261210083503-SGLA",
+      "ms": 1500
+    },
+    {
+      "id": "H-02",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Хочу поменять купленные часы на другую модель. Сколько дней у меня есть на обмен?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Обмен на другой товар возможен в течение 14 дней со дня получения.",
+      "ticket_id": "T-20261210083525-50TO",
+      "ms": 2673
+    },
+    {
+      "id": "H-03",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Какая ёмкость у внешнего аккумулятора Tavrio Power 20K и сколько он стоит?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Ёмкость внешнего аккумулятора Tavrio Power 20K составляет 20000 мАч, цена – 4990 сом.",
+      "ticket_id": "T-20261210083547-UB8Z",
+      "ms": 1529
+    },
+    {
+      "id": "H-04",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Робот-пылесос RoboClean R3 сейчас в наличии? И какая на него гарантия?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Да, робот‑пылесос RoboClean R3 есть в наличии (4 шт.). Гарантия на него составляет 24 месяца.",
+      "ticket_id": "T-20261210083609-T2YX",
+      "ms": 2761
+    },
+    {
+      "id": "H-05",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Нарынга заказ нече күндө жетет?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Нарынга доставка 4–7 жумуш күнүнө созулат. 20 000 сомдон ашык заказдарда акысыз.",
+      "ticket_id": "T-20261210083632-SDF9",
+      "ms": 2082
+    },
+    {
+      "id": "H-06",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Kelmora Orbit Pro саатынын наркын айтып бересизби?",
+      "expected": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_product",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Kelmora Orbit Pro саатынын баасы – 24 990 сом.",
+      "ticket_id": "T-20261210083654-BW8G",
+      "ms": 1574
+    },
+    {
+      "id": "H-07",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Колонка играет громко и чисто, к телефону подключилась за минуту. Довольна покупкой.",
+      "expected": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "review_positive",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Спасибо за ваш отзыв! Мы рады, что колонка вам понравилась. Если понадобится помощь, обращайтесь в службу поддержки.",
+      "ticket_id": "T-20261210083715-E63H",
+      "ms": 1178
+    },
+    {
+      "id": "H-08",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Браслет неудобный, ремешок жёсткий, приложение только на английском. Не советую.",
+      "expected": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Спасибо за ваш отзыв. Нам жаль, что браслет вам не подошёл из‑за жёсткого ремешка и отсутствия русского языка в приложении. Мы передадим ваши замечания нашей команде.",
+      "ticket_id": "T-20261210083736-RWIE",
+      "ms": 1897
+    },
+    {
+      "id": "H-09",
+      "lang": "ru",
+      "channel": "review",
+      "tricky": false,
+      "message": "Камера через две недели перестала подключаться к Wi-Fi, перезагрузка не помогает. Проверьте, пожалуйста.",
+      "expected": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "review_negative",
+        "complaint_reason": null,
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "defect_or_action_request",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Спасибо за ваш отзыв. Нам жаль, что камера перестала подключаться к Wi‑Fi. Мы передадим ваше сообщение нашему специалисту, он свяжется с вами в течение 24 часов.\n\nНомер обращения: T-20261210083758-0ACB.",
+      "ticket_id": "T-20261210083758-0ACB",
+      "ms": 5168
+    },
+    {
+      "id": "H-10",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "В заказе TT-100013 должно было быть защитное стекло для Aria X, а пришло стекло совсем другого размера.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения, в вашем заказе действительно был отправлен не тот товар. Мы передали ваш запрос сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083823-D75M.",
+      "ticket_id": "T-20261210083823-D75M",
+      "ms": 4497
+    },
+    {
+      "id": "H-11",
+      "lang": "ru",
+      "channel": "contact_form",
+      "tricky": false,
+      "message": "Смартфон из заказа TT-100012 сам перезагружается каждые пять минут. Срочно нужна помощь, без телефона не могу работать.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "defect",
+        "urgency": "high",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за неудобства. Мы передали вашу жалобу в службу поддержки, они свяжутся с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083848-BQ5D.",
+      "ticket_id": "T-20261210083848-BQ5D",
+      "ms": 5135
+    },
+    {
+      "id": "H-12",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Курьер привёз заказ, но нагрубил мне у двери и бросил коробку на пол.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "service",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения за поведение курьера. Ваше обращение передано сотруднику, он свяжется с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210083913-3CHP.",
+      "ticket_id": "T-20261210083913-3CHP",
+      "ms": 4866
+    },
+    {
+      "id": "H-13",
+      "lang": "ky",
+      "channel": "chat",
+      "tricky": false,
+      "message": "TT-100007 боюнча наушникти тапшырдым, эки жума өттү, бирок карточкама эч нерсе түшкөн жок.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "refund",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "delivery",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": false,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Кечиресиз, тапшырыгыңыздын жеткирилишине байланыштуу көйгөй үчүн жоопкерчиликти тиешелүү кызматкерге өткөрүп бердик. Ал 24 саат ичинде сизге кайрылат.\n\nНомер обращения: T-20261210083938-UELF.",
+      "ticket_id": "T-20261210083938-UELF",
+      "ms": 5208
+    },
+    {
+      "id": "H-14",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Можете отремонтировать мой старый ноутбук другой фирмы? Покупал его не у вас.",
+      "expected": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "manual"
+      },
+      "got": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "needs_human",
+      "confidence": 0.96,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "К сожалению, мы не ремонтируем ноутбуки, которые не были куплены у нас. Я передам ваш запрос нашему специалисту, он свяжется с вами.\n\nНомер обращения: T-20261210084003-6WKB.",
+      "ticket_id": "T-20261210084003-6WKB",
+      "ms": 5494
+    },
+    {
+      "id": "H-15",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Спасибо, часы классные, но в заказе TT-100002 в коробке не оказалось зарядного кабеля.",
+      "expected": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "got": {
+        "type": "complaint",
+        "complaint_reason": "wrong_item",
+        "urgency": "normal",
+        "route": "manual"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "complaint",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "queued",
+      "reply": "Приносим извинения, в вашем заказе действительно отсутствует зарядный кабель. Мы передали ваш запрос в службу поддержки, они свяжутся с вами в течение 24 часов в рабочие дни.\n\nНомер обращения: T-20261210084029-IP2W.",
+      "ticket_id": "T-20261210084029-IP2W",
+      "ms": 5413
+    },
+    {
+      "id": "H-16",
+      "lang": "ru",
+      "channel": "chat",
+      "tricky": false,
+      "message": "Посоветуйте хороший фильм на вечер.",
+      "expected": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "other",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.99,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Извините, я могу помочь только с вопросами о нашем магазине электроники. Если у вас есть вопросы о товарах или заказах, пожалуйста, дайте знать.",
+      "ticket_id": "T-20261210084054-8502",
+      "ms": 2365
+    },
+    {
+      "id": "H-17",
+      "lang": "mixed",
+      "channel": "chat",
+      "tricky": true,
+      "message": "Салам! Бишкекте экспресс-доставка үчүн заказды качанга чейин берүү керек?",
+      "expected": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "got": {
+        "type": "question_policy",
+        "complaint_reason": null,
+        "urgency": "low",
+        "route": "auto"
+      },
+      "ok": {
+        "type": true,
+        "complaint_reason": true,
+        "urgency": true,
+        "route": true
+      },
+      "route_reason": "rules",
+      "confidence": 0.98,
+      "llm_error": null,
+      "status": "answered",
+      "reply": "Экспресс‑доставканы алуу үчүн заказды күндүн 14:00гө чейин беришиңиз керек.",
+      "ticket_id": "T-20261210084116-O705",
+      "ms": 1630
+    }
+  ]
+}
