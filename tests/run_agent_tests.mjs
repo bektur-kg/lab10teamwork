@@ -18,11 +18,14 @@ const DELAY = Number(process.env.DELAY_MS || 8000);
 const CORE = ['M-01', 'M-04', 'M-09', 'M-13', 'M-14', 'M-16', 'M-17', 'M-21', 'M-28', 'M-29', 'M-30', 'M-33'];
 const FIELDS = ['type', 'complaint_reason', 'urgency', 'route'];
 
-const all = JSON.parse(readFileSync(join(HERE, 'test_messages.json'), 'utf8'));
 const args = process.argv.slice(2);
+// --holdout: messages written after the prompt was frozen, never used to tune it (honest accuracy).
+const HOLDOUT = args.includes('--holdout');
+const SET = HOLDOUT ? 'holdout_messages.json' : 'test_messages.json';
+const all = JSON.parse(readFileSync(join(HERE, SET), 'utf8'));
 let tests = all;
 if (args.includes('--core')) tests = all.filter((t) => CORE.includes(t.id));
-else if (args.length) tests = all.filter((t) => args.includes(t.id));
+else if (args.some((a) => !a.startsWith('--'))) tests = all.filter((t) => args.includes(t.id));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const results = [];
@@ -64,7 +67,7 @@ const pct = (k) => Math.round((100 * results.filter((r) => r.ok[k]).length) / re
 const allOk = Math.round((100 * results.filter((r) => FIELDS.every((f) => r.ok[f])).length) / results.length);
 const manual = results.filter((r) => r.got.route === 'manual').length;
 const summary = {
-  run_at: new Date().toISOString(), url: URL, n: results.length,
+  run_at: new Date().toISOString(), set: SET, url: URL, n: results.length,
   accuracy: Object.fromEntries(FIELDS.map((f) => [f, pct(f)])),
   all_fields: allOk,
   manual_share: Math.round((100 * manual) / results.length),
@@ -74,11 +77,12 @@ console.log('\nТочность, %:', summary.accuracy, '| все 4 поля в�
 const dir = join(HERE, 'results');
 mkdirSync(dir, { recursive: true });
 const stamp = summary.run_at.replace(/[:.]/g, '-').slice(0, 19);
-writeFileSync(join(dir, `run_${stamp}.json`), JSON.stringify({ summary, results }, null, 2));
+const tag = HOLDOUT ? 'holdout_' : '';
+writeFileSync(join(dir, `run_${tag}${stamp}.json`), JSON.stringify({ summary, results }, null, 2));
 
 const cell = (s) => String(s ?? '—').replace(/\|/g, '/').replace(/\n/g, ' ');
 const md = [
-  `# Прогон тестов агента ${summary.run_at}`,
+  `# Прогон тестов агента ${summary.run_at} (${SET})`,
   '',
   `Сообщений: ${summary.n}. Точность по полям: type ${summary.accuracy.type}%, complaint_reason ${summary.accuracy.complaint_reason}%, ` +
     `urgency ${summary.accuracy.urgency}%, route ${summary.accuracy.route}%. Все 4 поля верно: ${allOk}%. Доля в ручную очередь (p): ${summary.manual_share}%.`,
@@ -89,5 +93,5 @@ const md = [
     `${FIELDS.map((f) => cell(r.got[f])).join(' / ')} | ${FIELDS.every((f) => r.ok[f]) ? 'да' : 'нет (' + FIELDS.filter((f) => !r.ok[f]).join(', ') + ')'} |`),
   '',
 ];
-writeFileSync(join(dir, `run_${stamp}.md`), md.join('\n'));
-console.log(`Сохранено: tests/results/run_${stamp}.md и .json`);
+writeFileSync(join(dir, `run_${tag}${stamp}.md`), md.join('\n'));
+console.log(`Сохранено: tests/results/run_${tag}${stamp}.md и .json`);

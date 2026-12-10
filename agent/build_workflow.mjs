@@ -26,6 +26,17 @@ const CONFIG = {
   telegramChatId: '1246577534',
 };
 
+// Each teammate runs their own n8n: put your credential ids, sheet id and chat id in
+// agent/config.local.json (git-ignored, same shape as CONFIG, any subset of keys).
+const LOCAL = join(HERE, 'config.local.json');
+try {
+  const local = JSON.parse(read(LOCAL));
+  Object.assign(CONFIG, local, { credentials: { ...CONFIG.credentials, ...(local.credentials || {}) } });
+  console.log('Using overrides from agent/config.local.json');
+} catch (e) {
+  if (e.code !== 'ENOENT') throw e;
+}
+
 // ---------- knowledge base ----------
 const catalog = JSON.parse(read(join(PUB, 'catalog.json')));
 const reviews = JSON.parse(read(join(PUB, 'reviews.json')));
