@@ -3,3 +3,4 @@ __pycache__/
 *.docx~
 .superpowers/
 agent/config.local.json
+agent/*.local.json

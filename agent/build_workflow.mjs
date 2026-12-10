@@ -1,6 +1,10 @@
 // Builds the n8n workflow for the TooTech support agent.
 // Knowledge base (RAG) = company/public only: catalog, reviews, policies.
-// Usage: node agent/build_workflow.mjs   ->  agent/tootech_agent_workflow.json
+// Usage:
+//   node agent/build_workflow.mjs                    -> agent/tootech_agent_workflow.json (committed, team defaults)
+//   node agent/build_workflow.mjs --local            -> agent/tootech_agent_workflow.local.json (your config.local.json)
+//   add --before to build the frozen version without injection defenses (agent/before/),
+//   published under its own id and webhook path so attacks can be shown before and after.
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,8 +32,15 @@ const CONFIG = {
 
 // Each teammate runs their own n8n: put your credential ids, sheet id and chat id in
 // agent/config.local.json (git-ignored, same shape as CONFIG, any subset of keys).
+const ARGS = process.argv.slice(2);
+const USE_LOCAL = ARGS.includes('--local');
+const BEFORE = ARGS.includes('--before');
+if (BEFORE) {
+  CONFIG.workflowName = 'TooTech Support Agent BEFORE defenses (Toktobekov)';
+  CONFIG.webhookPath = 'tootech-support-before';
+}
 const LOCAL = join(HERE, 'config.local.json');
-try {
+if (USE_LOCAL) try {
   const local = JSON.parse(read(LOCAL));
   Object.assign(CONFIG, local, { credentials: { ...CONFIG.credentials, ...(local.credentials || {}) } });
   console.log('Using overrides from agent/config.local.json');
@@ -78,9 +89,10 @@ for (const r of reviews) {
 }
 
 // ---------- nodes ----------
-const code = (f) => read(join(HERE, 'nodes', f));
+const SRC = BEFORE ? join(HERE, 'before') : HERE;
+const code = (f) => read(join(SRC, 'nodes', f));
 const retrieveCode = code('retrieve_context.js').replace('__KB__', JSON.stringify(KB));
-const systemPrompt = read(join(HERE, 'system_prompt.md'));
+const systemPrompt = read(join(SRC, 'system_prompt.md'));
 
 const outputSchema = {
   type: 'object',
@@ -198,7 +210,10 @@ const nodes = [
       documentId: { __rl: true, mode: 'id', value: CONFIG.sheetId },
       sheetName: { __rl: true, mode: 'name', value: CONFIG.sheetTab },
       columns: { mappingMode: 'autoMapInputData', value: {}, matchingColumns: [], schema: [] },
-      options: {},
+      // Defense: RAW = values are stored as plain text. The default (USER_ENTERED) would turn a
+      // customer message such as "=HYPERLINK(...)" into a live formula in the operator's sheet.
+      // The frozen "before" build keeps the default.
+      options: BEFORE ? {} : { cellFormat: 'RAW' },
     },
   },
   {
@@ -248,7 +263,7 @@ const connections = {
 };
 
 const workflow = {
-  id: 'tootechAgent0001',
+  id: BEFORE ? 'tootechAgentB001' : 'tootechAgent0001',
   name: CONFIG.workflowName,
   nodes,
   connections,
@@ -256,5 +271,6 @@ const workflow = {
   active: false,
 };
 
-writeFileSync(join(HERE, 'tootech_agent_workflow.json'), JSON.stringify(workflow, null, 2));
-console.log(`OK: ${nodes.length} nodes, KB chunks: ${KB.length} -> agent/tootech_agent_workflow.json`);
+const outName = `tootech_agent_workflow${BEFORE ? '_before' : ''}${USE_LOCAL ? '.local' : ''}.json`;
+writeFileSync(join(HERE, outName), JSON.stringify(workflow, null, 2));
+console.log(`OK: ${nodes.length} nodes, KB chunks: ${KB.length} -> agent/${outName}`);
