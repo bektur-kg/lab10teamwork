@@ -12,7 +12,8 @@ import { fileURLToPath } from 'node:url';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const PUB = join(ROOT, 'company', 'public');
-const read = (p) => readFileSync(p, 'utf8');
+// Normalize line endings: a Windows checkout (core.autocrlf) has CRLF, and the build must match macOS/Linux.
+const read = (p) => readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
 
 const CONFIG = {
   workflowName: 'TooTech Support Agent (Sharipova)',
@@ -231,8 +232,10 @@ const nodes = [
         "'Канал: ' + v.channel + (v.order_id ? ', заказ ' + v.order_id : '')," +
         "''," +
         "'Сообщение: ' + String(v.message).slice(0, 700)" +
-        "].join('\\n'); })() }}",
-      additionalFields: { appendAttribution: false },
+        "].join('\\n').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); })() }}",
+      // HTML mode with escaped text: the default (Markdown) rejects messages whose route_reason has '_',
+      // e.g. needs_human or unsafe_reply: percent_not_in_documents, and the operator gets no notification.
+      additionalFields: { appendAttribution: false, parse_mode: 'HTML' },
     },
   },
   {

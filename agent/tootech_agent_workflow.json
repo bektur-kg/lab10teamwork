@@ -300,9 +300,10 @@
       },
       "parameters": {
         "chatId": "1246577534",
-        "text": "={{ (() => { const v = $('Validate & route').first().json; return ['🛎 ТооТех: обращение в ручную очередь','Тикет: ' + v.ticket_id,'Тип: ' + v.type + (v.complaint_reason ? ' / ' + v.complaint_reason : '') + ', срочность: ' + v.urgency,'Почему человеку: ' + v.route_reason,'Канал: ' + v.channel + (v.order_id ? ', заказ ' + v.order_id : ''),'','Сообщение: ' + String(v.message).slice(0, 700)].join('\\n'); })() }}",
+        "text": "={{ (() => { const v = $('Validate & route').first().json; return ['🛎 ТооТех: обращение в ручную очередь','Тикет: ' + v.ticket_id,'Тип: ' + v.type + (v.complaint_reason ? ' / ' + v.complaint_reason : '') + ', срочность: ' + v.urgency,'Почему человеку: ' + v.route_reason,'Канал: ' + v.channel + (v.order_id ? ', заказ ' + v.order_id : ''),'','Сообщение: ' + String(v.message).slice(0, 700)].join('\\n').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); })() }}",
         "additionalFields": {
-          "appendAttribution": false
+          "appendAttribution": false,
+          "parse_mode": "HTML"
         }
       }
     },
